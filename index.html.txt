@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>8 étapes pour booster sa confiance en soi</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #fffaf2;
+      color: #333;
+    }
+    .container {
+      display: flex;
+      justify-content: space-between;
+      padding: 50px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .content {
+      width: 55%;
+    }
+    .content h1 {
+      font-size: 28px;
+      color: #e67e22;
+    }
+    .content p {
+      font-size: 18px;
+      margin: 15px 0;
+    }
+    .content ul {
+      list-style: none;
+      padding: 0;
+    }
+    .content ul li {
+      margin: 10px 0;
+      font-size: 16px;
+    }
+    .form-box {
+      width: 35%;
+      background: #2c3e50;
+      color: #fff;
+      padding: 25px;
+      border-radius: 10px;
+    }
+    .form-box h2 {
+      margin-bottom: 20px;
+    }
+    .form-box input, 
+    .form-box select {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: none;
+      border-radius: 5px;
+    }
+    .form-box button {
+      background: #27ae60;
+      color: #fff;
+      border: none;
+      padding: 12px;
+      width: 100%;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .form-box button:hover {
+      background: #2ecc71;
+    }
+    .footer {
+      background: #1a1a1a;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="content">
+      <h1>Psssst... Ce guide est pour toi, mais il ne sera pas disponible éternellement 😉</h1>
+      <p>
+        Ce guide est tellement complet qu’il ne restera pas accessible longtemps.  
+        À l’intérieur, tu découvriras toutes les clés pour booster ta confiance en toi :
+      </p>
+      <ul>
+        <li>✅ La méthode en 8 étapes simples et efficaces</li>
+        <li>✅ Des exercices pratiques pour progresser chaque jour</li>
+        <li>✅ Des astuces psychologiques validées par des experts</li>
+        <li>✅ Un plan d’action clair et structuré</li>
+      </ul>
+      <p><em>(Beaucoup aimeraient l’avoir, ne laisse pas passer ta chance...)</em></p>
+    </div>
+
+    <div class="form-box">
+      <h2>Let's Go, c'est maintenant !</h2>
+      <form>
+        <input type="text" placeholder="Prénom" required>
+        <input type="text" placeholder="Nom" required>
+        <input type="email" placeholder="Email" required>
+        <select required>
+          <option value="">Votre priorité du moment</option>
+          <option>Gagner en confiance</option>
+          <option>Améliorer ma communication</option>
+          <option>Réussir mes projets</option>
+        </select>
+        <button type="submit">VALIDER</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="footer">
+    🚀 Donne une nouvelle dimension à ta vie en développant enfin une confiance solide et durable !
+  </div>
+
+</body>
+</html>
